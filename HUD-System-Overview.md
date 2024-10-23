@@ -3,12 +3,12 @@ There are 2 main components of the Sub Library HUD System
 1. The `ModdedSubHudManager`
 1. The `IUIElement` interface
 
-### Modded Sub HUD Manager
+#### Modded Sub HUD Manager
 Sub Library has a component named the `ModdedSubHudManager`, which controls the pilot HUD. It handles blending the alpha of the HUD between 0 and 1 when the player is not piloting and piloting respectively.
 
 It also handles the UI Elements, such as the Health Bar, Depth meter, Power meter, and others.
 
-### UI Elements
+#### UI Elements
 The `IUIElement` interface is in charge of coordinating updates between all UI elements through the HUD manager.
 
 There are multiple UI Elements out of the box for you to use, which include
