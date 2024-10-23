@@ -4,7 +4,7 @@ The first time you add the Serialization Manager to your prefab root, you may no
 For example:
 `MyCoolSub.SaveData.MySubSaveData`
 
-Note that this class must inherit from `BaseSubDataClass`
+Note that this class must inherit from `BaseSubDataClass`, and is case sensitive.
 
 Once you've assigned this field and the prefab identifier, you're done with the setup, and can now add scripts that apply the save data listener interfaces to use your save data.
 
