@@ -1,5 +1,5 @@
 # Home
-* ### [Introduction](https://github.com/Indigocoder1/SubLibrary/wiki)
+* ### [Introduction](https://github.com/Indigocoder1/SubLibrary/wiki/Introduction-to-Sub-Library)
 
 # Referencing the Cyclops
 * ### [Accessing the Cyclops Prefab](https://github.com/Indigocoder1/SubLibrary/wiki/Cyclops-References)
