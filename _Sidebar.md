@@ -12,5 +12,8 @@
 # Piloting UI
 * ### [HUD System](https://github.com/Indigocoder1/SubLibrary/wiki/HUD-System-Overview)
 
+# Fire System
+* ### [Using the Fire System](https://github.com/Indigocoder1/SubLibrary/wiki/Fire-System)
+
 # Utilities
 * ### [Prefab Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Prefab-Utilities)
