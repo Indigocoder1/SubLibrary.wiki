@@ -9,5 +9,8 @@
 * ### [Save Data Overview](https://github.com/Indigocoder1/SubLibrary/wiki/Save-Data-Overview)
 * ### [Using your Save Data](https://github.com/Indigocoder1/SubLibrary/wiki/Using-your-Save-Data)
 
+# Pilot HUD
+* ### [HUD Manager](https://github.com/Indigocoder1/SubLibrary/wiki/Hud-Manager)
+
 # Utilities
 * ### [Prefab Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Prefab-Utilities)
