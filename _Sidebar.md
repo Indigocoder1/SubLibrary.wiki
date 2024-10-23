@@ -1,4 +1,4 @@
 ## Home
 
 ## Referencing the Cyclops
-[Cyclops References](https://github.com/Indigocoder1/SubLibrary/wiki/Cyclops-References)
+[Accessing the Cyclops Prefab](https://github.com/Indigocoder1/SubLibrary/wiki/Cyclops-References)
