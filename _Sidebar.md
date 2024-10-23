@@ -10,6 +10,7 @@
 * ### [Using your Save Data](https://github.com/Indigocoder1/SubLibrary/wiki/Using-your-Save-Data)
 
 # Audio
+* ### [Audio Loader](https://github.com/Indigocoder1/SubLibrary/wiki/Audio-Loader)
 * ### [Custom Engine SFX](https://github.com/Indigocoder1/SubLibrary/wiki/Custom-Engine-SFX)
 
 # Piloting UI
