@@ -4,7 +4,7 @@ This is done to account for user-made engine looping sfx, which the normal sfx m
 
 ### Animation Curves
 This component offers customizability over volume and pitch of your sound file, relative to the current sub speed.<br>
-This customizability takes the place of `AnimationCurves`, which allow you to define your own functions in Unity that can smooth out keyframes using bézier curves.
+This customizability takes the place of `AnimationCurves`, which allow you to define your own functions in Unity by dragging and rotating control points. You can also manually set positions by right clicking on control points.
 
 To use these curves, simple click and drag the control points, or choose from one of the preset values.
 The recommended pitch max and min values are 1.5 and 0.52 respectively. If you go below or exceed these values the library will log a warning to the console.
