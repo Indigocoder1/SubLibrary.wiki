@@ -13,3 +13,5 @@ There are a lot of things to tweak on these at first glance, so here's a breakdo
 * Mode - This is the FMOD Mode that controls what properties your sound has. Defaults to a basic 3d setup, but can be tweaked greatly. (I.e. enabling looping with "LOOP_NORMAL" or "LOOP_BIDI")
 * Max Distance 3D - The max distance at which the sound can be heard. If this is and the min distance are left at 0 they are not registered.
 * Min Distance 3D - The minimum distance from the source to hear the sound.
+* Bus - Which FMOD Bus to register the sound too. Can be custom if desired.
+* Custom Bus Path - The bus path used if the bus enum is set to custom. Reference [this list](https://github.com/SubnauticaModding/Nautilus/blob/master/Nautilus/Documentation/resources/SN1-FMODBuses.txt) when setting a path.
