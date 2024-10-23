@@ -1,4 +1,4 @@
-The fire system in Sub Library has been modified and updated from the Cyclops fire system, to allow for greater customizability & expandability.
+The fire system in Sub Library has been modified and updated from the Cyclops fire system to allow for greater customizability & expandability.
 
 ## Fire Manager
 The `ModdedSubFire` component is the backbone of the fire system. It controls spawning fires, propagating the smoke value through rooms, and disabling and enabling the smoke impostor renderers.
