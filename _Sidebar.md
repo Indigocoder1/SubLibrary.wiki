@@ -1,6 +1,6 @@
-## Home
-[Home](https://github.com/Indigocoder1/SubLibrary/wiki)
+# Home
+* ### [Home](https://github.com/Indigocoder1/SubLibrary/wiki)
 
-## Referencing the Cyclops
-* [Accessing the Cyclops Prefab](https://github.com/Indigocoder1/SubLibrary/wiki/Cyclops-References)
-* [Copying Objects on the Cyclops](https://github.com/Indigocoder1/SubLibrary/wiki/Copying-Objects-on-the-Cyclops)
+# Referencing the Cyclops
+* ### [Accessing the Cyclops Prefab](https://github.com/Indigocoder1/SubLibrary/wiki/Cyclops-References)
+* ### [Copying Objects on the Cyclops](https://github.com/Indigocoder1/SubLibrary/wiki/Copying-Objects-on-the-Cyclops)
