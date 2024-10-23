@@ -1,3 +1,4 @@
+## Setting up the Type Name
 The first time you add the Serialization Manager to your prefab root, you may notice the `saveDataClassTypeName` field. This field is the type of your save data class, and includes the full namespace.<br>
 
 For example:
@@ -6,6 +7,8 @@ For example:
 Note that this class must inherit from `BaseSubDataClass`
 
 Once you've assigned this field and the prefab identifier, you're done with the setup, and can now add scripts that apply the save data listener interfaces to use your save data.
+
+## Casting to your Save Data
 One important thing though, is that the interfaces always pass `BaseSubDataClass` as the save data. This is done to ensure compatibility with all mods that use the library, but can be confusing if you don't know what to do with it.
 
 Due to the way inheritance and casting in C# work, you can still access the data in your custom save data class by casting it to your desired type. However, this can cause problems if it is the first script to ever access the save data on load, as by default the serialization manager has a `ModuleSaveData` instance as its save data. 
