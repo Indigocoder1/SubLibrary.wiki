@@ -2,7 +2,29 @@ Sub Library has a system for referencing objects on the Cyclops called the `Cycl
 
 You can access it directly via `CyclopsReferenceHandler.CyclopsReference`, or by using the interface `ICyclopsReferencer`. The latter must be called manually during prefab setup, either using a foreach loop or by using `InterfaceCallerHandler.InvokeCyclopsReferencers()` and passing in your prefab root.
 
-Example code:
+Example prefab setup code (Without using Interface Handler):
+```cs
+GameObject model = Main_Plugin.AssetBundle.LoadAsset<GameObject>("ChameleonSub");
+
+model.SetActive(false);
+GameObject chameleon = GameObject.Instantiate(model);
+
+yield return new WaitUntil(() => MaterialUtils.IsReady);
+
+//Apply shaders first so you don't mess with the instantiated stuff
+MaterialUtils.ApplySNShaders(chameleon, shininess: 1f);
+
+yield return CyclopsReferenceManager.EnsureCyclopsReference();
+
+foreach (ICyclopsReferencer referencer in chameleon.GetComponentsInChildren<ICyclopsReferencer>())
+{
+    referencer.OnCyclopsReferenceFinished(CyclopsReferenceManager.CyclopsReference);
+}
+
+prefabOut.Set(chameleon);
+```
+
+Example interface code:
 ```cs
 internal class ChameleonFXAssigner : MonoBehaviour, ICyclopsReferencer
 {
@@ -21,4 +43,4 @@ internal class ChameleonFXAssigner : MonoBehaviour, ICyclopsReferencer
     }
 }
 ```
-(Taken from the [Chameleon repo](https://github.com/Indigocoder1/Indigocoder_SubnauticaMods/blob/master/Chameleon/Monobehaviors/Prefabs/ChameleonFXAssigner.cs). While this doesn't use the Sub Library, it has its own system using the same concepts)
+(Taken from the [Chameleon repo](https://github.com/Indigocoder1/Indigocoder_SubnauticaMods/blob/master/Chameleon/). While this doesn't use the Sub Library, it has its own system using the same concepts)
