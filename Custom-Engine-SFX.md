@@ -13,7 +13,7 @@ Example curves are shown below
 Volume Over Speed:
 ![Example volume over speed curve](https://github.com/user-attachments/assets/c44b11fd-1987-490e-8ee4-7f39f0f8db24)
 
-Pitch Over Speed"
+Pitch Over Speed:
 ![Example pitch over speed curve](https://github.com/user-attachments/assets/7338750f-c662-4d47-925a-a0c63b5b22cc)
 
 The `playLoopSFXWhenNotMoving` bool allows you to keep having the sfx loop play even when you aren't moving, so you get a nice ambient hum in the background (assuming you have your animation curves set up that way)
