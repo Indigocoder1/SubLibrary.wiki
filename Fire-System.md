@@ -10,3 +10,5 @@ The `SubRoom` component is used with the `ModdedSubFire` component to deal with 
 Fields:
 * subFire - The `ModdedSubFire` that owns this room
 * linkedRooms - Any other `SubRoom`s accessible via this one (I.e. by a door or ladder).
+
+The object this script is attached to should have a trigger collider on it that defines the bounds of the room.
