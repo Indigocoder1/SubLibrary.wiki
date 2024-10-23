@@ -2,7 +2,7 @@
 This wiki contains a number of guides and explanations about the library, but there is some expected knowledge before diving in.
 
 ## Required Knowledge
-First off, you have to know basic modding knowledge to follow these tutorials. Stuff like prefab knowledge, and if possible Unity knowledge is crucial for using this library. <br><br>
+First off, you have to know basic modding knowledge to follow these tutorials. Concepts like prefabs, how scripts work in Unity and object hierarchy are crucial for using this library. <br><br>
 
 Unlike another submarine library, Vehicle Framework, this library is designed to work with Thunderkit, which is a tool designed for Unity that allows you to use the scripts from the game in Unity, and have them attach correctly when build to an asset bundle.<br>
 This means, for example, that you could make a cube, attach the `ReaperLeviathan` component to it, and after some stitching together of scripts, get it to work in game without manually adding that script during prefab setup.<br><br>
