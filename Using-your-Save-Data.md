@@ -22,7 +22,8 @@ public static MySaveData EnsureAsMySaveData(this BaseSubDataClass baseData)
     if (data == null) data = new MySaveData ();
 
     return data;
-}```
+}
+```
 
 This will allow you to call this method on any `BaseSubDataClass`, allowing you to do something like this:
 ```cs
@@ -30,4 +31,5 @@ public void OnSaveDataLoaded(BaseSubDataClass saveData)
 {
     var mySaveData = saveData.EnsureAsMySaveData();
     // You could then do whatever you need with this data
-}```
+}
+```
