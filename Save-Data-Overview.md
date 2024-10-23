@@ -1,4 +1,4 @@
-The Sub Library has a robust save data system capable of supporting multiple save data variations across different prefabs in game, as well as saving arbitrary data<br><br>
+The Sub Library has a robust save data system capable of supporting multiple save data variations across different prefabs in game, as well as saving arbitrary data.<br><br>
 
 Using this system will likely simplify your mod, and reduce the work you have to do to get persistent subs that players will enjoy.
 
