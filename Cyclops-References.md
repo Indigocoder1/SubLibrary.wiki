@@ -43,4 +43,5 @@ internal class ChameleonFXAssigner : MonoBehaviour, ICyclopsReferencer
     }
 }
 ```
-(Taken from the [Chameleon repo](https://github.com/Indigocoder1/Indigocoder_SubnauticaMods/blob/master/Chameleon/). While this doesn't use the Sub Library, it has its own system using the same concepts)
+Code examples taken from the [Chameleon repo](https://github.com/Indigocoder1/Indigocoder_SubnauticaMods/blob/master/Chameleon/). <br>
+While this doesn't use the Sub Library, it has its own system using the same concepts
