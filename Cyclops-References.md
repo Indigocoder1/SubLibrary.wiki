@@ -24,7 +24,7 @@ foreach (ICyclopsReferencer referencer in chameleon.GetComponentsInChildren<ICyc
 prefabOut.Set(chameleon);
 ```
 
-Example interface code:
+Example interface implementation:
 ```cs
 internal class ChameleonFXAssigner : MonoBehaviour, ICyclopsReferencer
 {
