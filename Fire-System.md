@@ -1,0 +1,1 @@
+The fire system in Sub Library has been modified and updated from the Cyclops fire system, to allow for greater customizability & expandability.
