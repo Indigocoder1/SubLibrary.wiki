@@ -6,10 +6,10 @@ You can create a Custom FMOD Asset through the Create menu in Unity. It's under 
 
 ### Variables
 There are a lot of things to tweak on these at first glance, so here's a breakdown of what they all do.
-* #### Path - The path of the FMOD Asset. Usually related to what the sound clip is being used for.
-* #### ID - Can be either the same as the path or left blank.
-* #### Audio Clip - The audio clip for this FMOD Asset. Will be registered attached to the asset you assign it to.
-* #### Do No Auto Register - Does what it says. If you want to register this manually but still want to use the `SubAudioLoader` method, this is what you are looking for.
-* #### Mode - This is the FMOD Mode that controls what properties your sound has. Defaults to a basic 3d setup, but can be tweaked greatly. (I.e. enabling looping with "LOOP_NORMAL" or "LOOP_BIDI")
-* #### Max Distance 3D - The max distance at which the sound can be heard. If this is and the min distance are left at 0 they are not registered.
-* #### Min Distance 3D - The minimum distance from the source to hear the sound.
+* Path - The path of the FMOD Asset. Usually related to what the sound clip is being used for.
+* ID - Can be either the same as the path or left blank.
+* Audio Clip - The audio clip for this FMOD Asset. Will be registered attached to the asset you assign it to.
+* Do No Auto Register - Does what it says. If you want to register this manually but still want to use the `SubAudioLoader` method, this is what you are looking for.
+* Mode - This is the FMOD Mode that controls what properties your sound has. Defaults to a basic 3d setup, but can be tweaked greatly. (I.e. enabling looping with "LOOP_NORMAL" or "LOOP_BIDI")
+* Max Distance 3D - The max distance at which the sound can be heard. If this is and the min distance are left at 0 they are not registered.
+* Min Distance 3D - The minimum distance from the source to hear the sound.
