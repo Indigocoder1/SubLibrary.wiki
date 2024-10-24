@@ -26,4 +26,4 @@
 
 # Miscellaneous
 * ### [Prefab Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Prefab-Utilities)
-* ### [Camera Name Assigner](https://github.com/Indigocoder1/SubLibrary/wiki/Camera-Name-Assigner)
+* ### [Miscellaneous Scripts](https://github.com/Indigocoder1/SubLibrary/wiki/Miscellaneous-Scripts)
