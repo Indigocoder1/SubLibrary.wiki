@@ -16,7 +16,7 @@ Some other assets you will need are the `PathReference` and `Manifest` assets.
 The Manifest asset will hold your AssetBundle data, and is also required for the Pipeline asset.<br>
 Path references allow you to write out paths to things like your game folder which can then be reused like writing out a variable in code.
 
-Here is an example of a Manifest. Note that the Sort and Reverse buttons are from a custom editor, so you will not have them.<br>
+Here is an example of a Manifest. Note that the `Sort` and `Reverse` buttons are from a custom editor, so you will not have them.<br>
 ![Example manifest data asset](https://github.com/user-attachments/assets/3ae173e0-2820-4092-b523-3a2e73bad41a)
 
 # Putting Together a Build Pipeline
