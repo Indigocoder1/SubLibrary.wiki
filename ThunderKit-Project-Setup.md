@@ -4,10 +4,10 @@ ThunderKit is a powerful tool, but it can be tedious to set up.
 The first thing you will need to do is download the Unity Hub and the version of Unity that Subnautica uses (Version 2019.4.36f).<br>
 If you already have Unity Hub installed you only need to download the correct version.
 
-Unity hub: [https://unity.com/download](https://unity.com/download)
-Unity version archive: [https://unity.com/releases/editor/archive](https://unity.com/releases/editor/archive)
+Unity hub: [https://unity.com/download](https://unity.com/download)<br>
+Unity version archive: [https://unity.com/releases/editor/archive](https://unity.com/releases/editor/archive)<br>
 
-Once you've installed both open Unity hub and click "New Project" in the top right. This window will appear.
+Once you've installed both, open the Unity hub and click "New Project" in the top right. This window will appear.
 ![Unity Hub create new project screen](https://github.com/user-attachments/assets/90460895-ca05-4009-8a8f-ff40ff7626ac)
 
 You'll want to ensure your version is the correct one, and then select 3D core from the templates. Choose your name and then click "Create Project".<br>
