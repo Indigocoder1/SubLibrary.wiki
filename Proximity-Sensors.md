@@ -21,5 +21,5 @@ The proxy sensors also come with gizmos to visualize your sensor nodes.
 
 There are toggles for enabling the gizmos, having them always enabled, and a color parameter for the color of the gizmos.
 
-## Note
+## Disclaimer
 The proximity sensors only detect terrain, so keep that in mind while testings. Things such as precursor structures will not be detected.
