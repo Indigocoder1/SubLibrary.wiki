@@ -24,6 +24,6 @@
 # Fire System
 * ### [Using the Fire System](https://github.com/Indigocoder1/SubLibrary/wiki/Fire-System)
 
-# Utilities
+# Miscellaneous
 * ### [Prefab Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Prefab-Utilities)
 * ### [Camera Name Assigner](https://github.com/Indigocoder1/SubLibrary/wiki/Camera-Name-Assigner)
