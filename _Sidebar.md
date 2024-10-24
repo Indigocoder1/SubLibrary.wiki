@@ -16,6 +16,7 @@
 
 # Upgrades
 * ### [Upgrades Overview](https://github.com/Indigocoder1/SubLibrary/wiki/Upgrade-System-Overview)
+* ### [Using the Upgrade System](https://github.com/Indigocoder1/SubLibrary/wiki/Using-the-Upgrade-System)
 
 # Piloting UI
 * ### [HUD System](https://github.com/Indigocoder1/SubLibrary/wiki/HUD-System-Overview)
