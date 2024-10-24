@@ -1,4 +1,4 @@
-Thunderkit is a powerful tool, but it can be tedious to set up.
+ThunderKit is a powerful tool, but it can be tedious to set up.
 
 ## Creating the Unity Project
 The first thing you will need to do is download the Unity Hub and the version of Unity that Subnautica uses (Version 2019.4.36f).<br>
