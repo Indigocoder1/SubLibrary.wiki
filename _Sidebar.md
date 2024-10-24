@@ -2,7 +2,7 @@
 * ### [Introduction](https://github.com/Indigocoder1/SubLibrary/wiki/Introduction-to-Sub-Library)
 
 # Prefab Requirements
-* ### 
+* ### [Recommended Prefab Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Recommened-Prefab-Setup)
 
 # Referencing the Cyclops
 * ### [Accessing the Cyclops Prefab](https://github.com/Indigocoder1/SubLibrary/wiki/Cyclops-References)
