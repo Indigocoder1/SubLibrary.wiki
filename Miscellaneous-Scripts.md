@@ -5,3 +5,11 @@ Gives callbacks for when construction has started and finished, as well as copyi
 
 ## Remove Bangs From Small Fish
 Does what is says. The minimum mass property sets the minimum rigidbody mass required for a collision to make a sound.
+
+## Camera Name Assigner
+Sets the camera names that you see when you're in the camera UI to whatever you want. Must be on the same GameObject as your CyclopsExternalCams component.
+
+Notes:
+*The number of camera names should match up with the amount of camera positions you assign on the external cams component.
+*The name assigner takes localization keys as the names, so make sure you register a localization file.
+
