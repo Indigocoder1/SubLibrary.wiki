@@ -10,9 +10,9 @@ This ensures more accurate lighting between the 3.
 
 ## How to use it
 To use the sky manager, you simply need to add it to your prefab root, and then apply the tag scripts to the desired GameObjects. These tags include ones for the exterior, windows, and one for excluding a light from the lighting controller.
-* SubExteriorTag
-* SubWindowTag
-* ExcludeFromLightingController
+* `SubExteriorTag`
+* `SubWindowTag`
+* `ExcludeFromLightingController`
 
 Note that these scripts do not actually do anything, and are simply there for identification by the sky manager.
 
