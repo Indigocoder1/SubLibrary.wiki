@@ -3,6 +3,7 @@
 
 # ThunderKit
 * ### [Project Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Thunderkit-Project-Setup)
+* ### [ThunderKit Pipeline](https://github.com/Indigocoder1/SubLibrary/wiki/ThunderKit-Pipeline)
 
 # Prefab Requirements
 * ### [Recommended Prefab Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Recommened-Prefab-Setup)
