@@ -25,7 +25,7 @@ Click on “ThunderKit settings”, and then click “Browse”. Then, navigate 
 Once that is done, click “Import”. You will get a prompt asking if you want to disable the Automatic Assembly Updater. Select yes. You will also get a prompt asking to restart your project. You should select yes as leaving it open can cause errors.
 
 Once the installation is complete, you will be prompted to restart your project again. This is recommended, but not required.
-You also may have noticed that the TK window pops up every time you open the project. To disable this, untick the “Show at Startup” option.
+You also may have noticed that the TK window pops up every time you open the project. To disable this, untick the “Show at Startup” option.<br>
 ![TK "Show on startup" setting](https://github.com/user-attachments/assets/af455d73-2dee-488c-8bc7-83d50111dfe5)
 
 ## Possible Errors
