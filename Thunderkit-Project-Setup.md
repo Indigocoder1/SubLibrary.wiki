@@ -29,7 +29,7 @@ You also may have noticed that the TK window pops up every time you open the pro
 ![TK "Show on startup" setting](https://github.com/user-attachments/assets/af455d73-2dee-488c-8bc7-83d50111dfe5)
 
 ## Possible Errors
-You may have some errors in the console such as `Unloading broken assembly ______, this assembly can cause crashes in the runtime.` or `Could not delete file Library/ScriptAssemblies/_____`. You can ignore these files as they won’t actually break anything.
+You may have some errors in the console such as `Unloading broken assembly ______, this assembly can cause crashes in the runtime.` or `Could not delete file Library/ScriptAssemblies/_____`. You can ignore these files as they won’t actually break anything.<br>
 ![Various script errors in Unity](https://github.com/user-attachments/assets/410fe2bb-f8d2-476a-95bc-ca2ba48a8960)
 
 ## Removing Publicized Files
