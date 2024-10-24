@@ -9,4 +9,4 @@ To use it, simply add it to a GameObject and fill in the values. For single rend
 Note that this script has been added to Nautilus pre-release version 1.0.0.33, so once that has been fully released this script will no longer be needed, and it is recommended to use Nautilus's version instead.
 
 ## Apply SN Shaders
-This is a simple script that just runs `MaterialUtils.ApplySNShaders` to the specified GameObject. This script will also be deprecated once Nautilus Pre.33 releases.
+This is a simple script that just runs `MaterialUtils.ApplySNShaders` on the specified GameObject. This script will also be deprecated once Nautilus Pre.33 releases.
