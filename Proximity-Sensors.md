@@ -23,3 +23,5 @@ The rest of the parameters are rather self explanatory, and don't require furthe
 The proxy sensors also come with gizmos to visualize your sensor nodes.
 
 There are toggles for enabling the gizmos, having them always enabled, and a color parameter for the color of the gizmos.
+
+Note that these gizmos are not 100% accurate in their depiction of the spherecasts, as they are stretched capsules, whereas a real spherecast would look more like a cylinder with 2 spheres at each end.
