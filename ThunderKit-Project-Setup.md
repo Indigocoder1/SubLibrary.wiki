@@ -11,6 +11,7 @@ Once you've installed both, open the Unity hub and click "New Project" in the to
 ![Unity Hub create new project screen](https://github.com/user-attachments/assets/90460895-ca05-4009-8a8f-ff40ff7626ac)
 
 You'll want to ensure your version is the correct one, and then select `3D Core` from the templates list. Select a project name and location and then click "Create Project".<br>
+
 Unity will now open. This may take a while.
 
 ## Installing ThunderKit
