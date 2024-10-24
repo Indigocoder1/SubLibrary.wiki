@@ -52,6 +52,6 @@ To build the pipeline, simply click the execute button at the top of the pipelin
 
 For easy access, you can also enable the `Quick Access` toggle left of the execute button to make it show up in a list of quick-access pipelines at the top of your scene window.
 ![Dropdown example](https://github.com/user-attachments/assets/aedd34e0-b238-4076-b228-22b7a21d0221)
-![Selected pipeline example]https://github.com/user-attachments/assets/48854e2a-7a09-412d-8791-291cdfa84d0b)
+![Selected pipeline example](https://github.com/user-attachments/assets/48854e2a-7a09-412d-8791-291cdfa84d0b)
 
 You can then press execute from there instead of going to the asset and clicking on it there.
