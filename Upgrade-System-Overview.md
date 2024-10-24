@@ -23,6 +23,6 @@ The object they are put on should have a `ChildObjectIdentifier` component on it
 ## Upgrade Modules
 Upgrade modules are left up to the modder's creation, but some common module bases are provided. These are the depth module, and charger module (I.e. thermal or solar). To create a custom module, simply make a script inheriting from `MonoBehavior` and `IOnModuleChange`, and optionally add the `ModdedSubModuleAttribute` attribute.
 
-Here are some examples of custom modules on the [Seal](https://github.com/LeeTwentyThree/SealSub/blob/main/SealSubMod/MonoBehaviours/UpgradeModules) and [Chameleon](https://github.com/Indigocoder1/Indigocoder_SubnauticaMods/tree/master/Chameleon/Monobehaviors/UpgradeModules)
+Here are some examples of custom modules on the [Seal](https://github.com/LeeTwentyThree/SealSub/blob/main/SealSubMod/MonoBehaviours/UpgradeModules) and [Chameleon](https://github.com/Indigocoder1/Indigocoder_SubnauticaMods/tree/master/Chameleon/Monobehaviors/UpgradeModules).
 
 To register your mod's custom upgrade modules, you can use either `ModuleFunctionalityHandler.RegisterModuleFunction` or `ModuleFunctionalityHandler.RegisterModuleFunctions`. The former registers a single behavior and the latter searches the entire given assembly for classes with the `ModdedSubModuleAttribute` attribute to automatically register them.
