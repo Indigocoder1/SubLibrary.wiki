@@ -15,7 +15,7 @@ You'll want to ensure your version is the correct one, and then select `3D Core`
 Unity will now open. This may take a while.
 
 ## Installing ThunderKit
-The next thing we’ll do is install ThunderKit. To do this, first go to Window → Package manager in Unity. Then, click the plus at the top left and select “Add package from git URL”.
+The next thing we’ll do is install ThunderKit. To do this, first go to `Window → Package manager` in Unity. Then, click the plus at the top left and select “Add package from git URL”.
 The URL you will want to use is this: [https://github.com/PassivePicasso/ThunderKit.git](https://github.com/PassivePicasso/ThunderKit.git)
 
 TK will now install, which may take some time. Once the installation is complete, a new window will pop up to configure your import settings.
