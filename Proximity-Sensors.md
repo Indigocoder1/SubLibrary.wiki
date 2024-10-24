@@ -4,7 +4,7 @@ Sub Library has a robust proximity sensor system that supports an arbitrary amou
 The proximity sensors only detect terrain, so keep that in mind while testing. Things such as precursor structures will not be detected.
 
 ## Sensor Nodes
-The first thing you will likely notice is the list of `SensorNode`s. These structs hold the data for each location at which collision is checked for. 
+The first thing you will likely notice after you add the `SubProximitySensors` component to a GameObject is the list of `SensorNode`s. These structs hold the data for each location at which collision is checked for. 
 
 They take a `GameObject` for the warning dot on the UI that is attached to this node, a `Transform` for the location of the probe, and 2 floats for the spherecast data.
 
