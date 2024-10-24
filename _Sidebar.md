@@ -16,6 +16,7 @@
 
 # Materials
 * ### [Sub Sky Manager](https://github.com/Indigocoder1/SubLibrary/wiki/Sub-Sky-Manager)
+* ### [Material Helpers](https://github.com/Indigocoder1/SubLibrary/wiki/Material-Helpers)
 
 # Upgrades
 * ### [Upgrades Overview](https://github.com/Indigocoder1/SubLibrary/wiki/Upgrade-System-Overview)
