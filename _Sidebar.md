@@ -28,6 +28,9 @@
 # Fire System
 * ### [Using the Fire System](https://github.com/Indigocoder1/SubLibrary/wiki/Fire-System)
 
+# Proximity Sensors
+* ### [Proximity Sensors](https://github.com/Indigocoder1/SubLibrary/wiki/Proximity-Sensors)
+
 # Miscellaneous
 * ### [Prefab Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Prefab-Utilities)
 * ### [Miscellaneous Scripts](https://github.com/Indigocoder1/SubLibrary/wiki/Miscellaneous-Scripts)
