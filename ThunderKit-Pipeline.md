@@ -35,7 +35,7 @@ Next, you'll need to create the manifest. Create a manifest asset and add an `As
 The final step is to create a Pipeline asset. Once you've done that, drag in the manifest you created earlier.<br>
 Now, there are a few ways to build your asset bundle from here, but I'm going to give an example that gives longer build times, but ensures TK can't break and decide to not build your asset bundle.
 
-Here is the pipeline I have created:
+Here is the pipeline I have created:<br>
 ![Example pipeline asset](https://github.com/user-attachments/assets/d94c2363-c673-4ad3-85d1-0375918ba44a)
 
 It might look confusing, so here's a breakdown on each step:
@@ -51,7 +51,10 @@ To build the pipeline, simply click the execute button at the top of the pipelin
 ![Pipeline execute button](https://github.com/user-attachments/assets/705fd56d-e6c7-4846-bdd5-d48635906314)
 
 For easy access, you can also enable the `Quick Access` toggle left of the execute button to make it show up in a list of quick-access pipelines at the top of your scene window.<br>
-![Dropdown example](https://github.com/user-attachments/assets/aedd34e0-b238-4076-b228-22b7a21d0221)<br>
+![Dropdown example](https://github.com/user-attachments/assets/aedd34e0-b238-4076-b228-22b7a21d0221)<br><br>
 ![Selected pipeline example](https://github.com/user-attachments/assets/48854e2a-7a09-412d-8791-291cdfa84d0b)<br>
 
 You can then press execute from there instead of going to the asset and clicking on it there.
+
+
+As you can see, ThunderKit's build pipeline is very versatile, and much more customizable than the basic Unity Asset Bundle Browser. You can now use this pipeline to quickliy build and test your mod without having to manually move around files, which will no doubt reduce the time you spend between testing mod changes.
