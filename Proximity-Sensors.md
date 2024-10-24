@@ -1,5 +1,8 @@
 Sub Library has a robust proximity sensor system that supports an arbitrary amount of sensor points.
 
+## Disclaimer
+The proximity sensors only detect terrain, so keep that in mind while testing. Things such as precursor structures will not be detected.
+
 ## Sensor Nodes
 The first thing you will likely notice is the list of `SensorNode`s. These structs hold the data for each location at which collision is checked for. 
 
@@ -20,6 +23,3 @@ The rest of the parameters are rather self explanatory, and don't require furthe
 The proxy sensors also come with gizmos to visualize your sensor nodes.
 
 There are toggles for enabling the gizmos, having them always enabled, and a color parameter for the color of the gizmos.
-
-## Disclaimer
-The proximity sensors only detect terrain, so keep that in mind while testings. Things such as precursor structures will not be detected.
