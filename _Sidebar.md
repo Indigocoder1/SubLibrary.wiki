@@ -1,6 +1,9 @@
 # Home
 * ### [Introduction](https://github.com/Indigocoder1/SubLibrary/wiki/Introduction-to-Sub-Library)
 
+* ThunderKit
+* ### [Project Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Thunderkit-Project-Setup)
+
 # Prefab Requirements
 * ### [Recommended Prefab Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Recommened-Prefab-Setup)
 
