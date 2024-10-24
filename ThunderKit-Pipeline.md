@@ -6,7 +6,7 @@ The TK pipeline has a system that allows you to select various jobs it will comp
 
 To use the Build Pipeline in the first place, you have to create a pipeline asset. To do this, you can right click in your project folder, and go to `Create/ThunderKit/Pipeline`.
 
-![Create menu image](https://github.com/user-attachments/assets/27e0eae9-9f9d-4c3c-a258-6438aa8e751f)
+![Create menu image](https://github.com/user-attachments/assets/68be45f0-ab44-4c70-95e3-c5a13d75104b)
 
 Once you've done that, you can click on `Add Pipeline Job` to add any of the aforementioned jobs.
 
