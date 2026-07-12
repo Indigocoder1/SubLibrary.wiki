@@ -38,7 +38,7 @@ The final step is to create a Pipeline asset. Once you've done that, drag in the
 Now, there are a few ways to build your asset bundle from here, but I'm going to give an example that gives longer build times, but ensures TK can't break and decide to not build your asset bundle.
 
 Here is the pipeline I have created:<br>
-![Example pipeline asset](https://github.com/user-attachments/assets/d94c2363-c673-4ad3-85d1-0375918ba44a)
+<img width="530" height="900" alt="image" src="https://github.com/user-attachments/assets/f638f6e0-5935-40c5-875a-0907287c77bf" />
 
 It might look confusing, so here's a breakdown on each step:
 1. Deletes the previously cached Asset Bundle to ensure TK rebuilds it each time
