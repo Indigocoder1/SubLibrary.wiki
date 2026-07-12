@@ -23,7 +23,7 @@ Here is an example of a Manifest. Note that the `Sort` and `Reverse` buttons are
 Now that you've got a basic understanding of all the pieces you'll need for the pipeline, it's time to put it together.
 
 ## Path References
-The first things you'll need are 2 `PathReference`es. One for the path to your Assets folder in your mod folder, and one for the path to where your AssetBundle will be built.<br>
+The first things you'll need are 2 `PathReference` objects. One for the path to your Assets folder in your mod folder, and one for the path to where your AssetBundle will be built.<br>
 Here are examples of both:<br>
 ![Asset bundle path example](https://github.com/user-attachments/assets/9153744d-8b9f-458f-850a-15f5c040f503)<br>
 ![Assets folder path example](https://github.com/user-attachments/assets/b9d29d8d-6469-4e2b-baf4-d529e042fbca)
