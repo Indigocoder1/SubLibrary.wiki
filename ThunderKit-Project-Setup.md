@@ -38,3 +38,14 @@ If you are using publicized game files, TK will automatically import them into U
 ![Publicized files image](https://github.com/user-attachments/assets/27e6a039-9432-4814-a264-c1111e735c54)
 
 And that's it! You've successfully set up ThunderKit. You can test it out to see if it's working by trying to add a component such as the `ReaperLeviathan` component to any GameObject in the scene. If it shows up in the available scripts, TK is working. If not, try restarting the Unity editor or go through these steps again.
+
+## Adding the BepInEx package
+This step is required if you are planning on adding references to any mods in your project.<br>
+First, go to Tools->Thunderkit->Packages
+<img width="531" height="203" alt="image" src="https://github.com/user-attachments/assets/6a79676c-ded0-4227-8131-22eb97a13c17" />
+
+Then, select "Bep In Ex Pack" and click install in the top right.
+<img width="1380" height="786" alt="image" src="https://github.com/user-attachments/assets/1ccfdef5-563f-4338-9ffb-b4b77ffb712e" />
+
+
+The package should now be installed and any mods you have referenced in the project should work correctly
