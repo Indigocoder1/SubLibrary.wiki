@@ -13,3 +13,5 @@ Notes:
 *The number of camera names should match up with the amount of camera positions you assign on the external cams component.
 *The name assigner takes localization keys as the names, so make sure you register a localization file.
 
+## Custom Validation Range
+* Increases the validation range for larger (or smaller) subs. When the player is outside this range, they will be removed from the sub automatically
