@@ -3,7 +3,7 @@ To make the sub able to move, you'll need to add a power source as a child of th
 When assigning the `storageRoot` variable on EnergyMixins or when using `ChildObjectIdentifier`s in general, make sure to use the `ChildObjectIdentifierFix` to set a GUID on the identifier.
 
 ## Live Mixin Setup
-Your LiveMixin will also need a LiveMixinData. This can be accessed by going to the `Project` tab, right clicking, and going to Create->Subnautica->LiveMixinData
+Your LiveMixin will also need a LiveMixinData. This can be accessed by going to the `Project` tab, right clicking, and going to Create->Subnautica->LiveMixinData<br>
 <img width="341.5" height="521.5" alt="Preview of where the LiveMixinData is in the create menu" src="https://github.com/user-attachments/assets/da403d39-2231-412a-a708-0c40cdc94c49" />
 
 You can set all the toggles to false, except for `BroadcastKillOnDeath` which needs to be true, and `InvincibleInCreative`, which is recommended to be set to true. The max health can be whatever you want.
