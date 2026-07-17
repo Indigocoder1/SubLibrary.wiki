@@ -6,7 +6,7 @@ When assigning the `storageRoot` variable on EnergyMixins or when using `ChildOb
 Your LiveMixin will also need a LiveMixinData. This can be accessed by going to the `Project` tab, right clicking, and going to Create->Subnautica->LiveMixinData<br>
 <img width="341.5" height="521.5" alt="Preview of where the LiveMixinData is in the create menu" src="https://github.com/user-attachments/assets/da403d39-2231-412a-a708-0c40cdc94c49" />
 
-You can set all the toggles to false, except for `BroadcastKillOnDeath` which needs to be true, and `InvincibleInCreative`, which is recommended to be set to true. The max health can be whatever you want.
+You can set all the toggles to false, except for `BroadcastKillOnDeath` which needs to be true, and `InvincibleInCreative`, which is recommended to be set to true. The max health can be whatever you want.<br>
 <img width="527" height="482" alt="An example LiveMixinData" src="https://github.com/user-attachments/assets/f37dd8d2-63fb-4ed7-9327-5611133b1663" />
 
 ## Ping Instance Setup
@@ -17,7 +17,7 @@ You will need to create and assign a transform for the origin of your sub's ping
 You will need to make a transform that you want to be the center of rotation for your sub and assign it to the `subAxis` field on the SubRoot. This transform should also have its forward axis aligned with the front of the sub.
 
 You need to make a GameObject with a `CustomEngineSFXManager` component on it somewhere on your prefab and assign it to the `engineRPMManager` field on your `SubControl` script to add movement SFX.<br>
-Here's an example of the SFX manager from the Prototype:
+Here's an example of the SFX manager from the Prototype:<br>
 <img width="584" height="788" alt="Example EngineSFXManager setup" src="https://github.com/user-attachments/assets/b04761b4-2730-4f79-ad31-2bfa69d4addb" />
 
 The volume over speed curve:<br>
