@@ -11,3 +11,6 @@ You will also need some knowledge of Unity and AssetBundles to use this library 
 
 ## Common Occurrences
 Most fields that are accessible in Unity provided by this library have tooltips on them. This means that if you hover over the field name in Unity it will give you a description of what that field is. Use this if you are ever confused about something
+
+## Additional Questions
+If you have questions that you feel are not covered by this wiki, please reach out to my discord: @gamingforfun
