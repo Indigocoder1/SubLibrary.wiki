@@ -14,4 +14,4 @@ Notes:
 *The name assigner takes localization keys as the names, so make sure you register a localization file.
 
 ## Custom Validation Range
-* Increases the validation range for larger (or smaller) subs. When the player is outside this range, they will be removed from the sub automatically
+Increases the validation range for larger (or smaller) subs. When the player is outside this range, they will be removed from the sub automatically
