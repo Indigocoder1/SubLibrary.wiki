@@ -19,8 +19,10 @@ You will need to make a transform that you want to be the center of rotation for
 You need to make a GameObject with a `CustomEngineSFXManager` component on it somewhere on your prefab and assign it to the `engineRPMManager` field on your `SubControl` script to add movement SFX.<br>
 Here's an example of the SFX manager from the Prototype:
 <img width="584" height="788" alt="Example EngineSFXManager setup" src="https://github.com/user-attachments/assets/b04761b4-2730-4f79-ad31-2bfa69d4addb" />
+
 The volume over speed curve:
 <img width="616" height="382.5" alt="Example volume over speed curve" src="https://github.com/user-attachments/assets/169f92f8-bdf1-4c68-a511-fad659e0b4ff" />
+
 The pitch over speed curve:
 <img width="615" height="377" alt="Example pitch over speed curve" src="https://github.com/user-attachments/assets/a4cb9cc0-cdae-491d-b232-5e2b8b34d6c6" />
 
