@@ -6,7 +6,7 @@
 * ### [ThunderKit Pipeline](https://github.com/Indigocoder1/SubLibrary/wiki/ThunderKit-Pipeline)
 
 # Prefab Requirements
-* ### [Recommended Prefab Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Recommened-Prefab-Setup)
+* ### [Recommended Code Setup](https://github.com/Indigocoder1/SubLibrary/wiki/Recommened-Prefab-Setup)
 * ### [Additional Setup in Unity](https://github.com/Indigocoder1/SubLibrary/wiki/Additional-Setup-in-Unity)
 
 # Referencing the Cyclops
