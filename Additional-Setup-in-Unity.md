@@ -20,10 +20,10 @@ You need to make a GameObject with a `CustomEngineSFXManager` component on it so
 Here's an example of the SFX manager from the Prototype:
 <img width="584" height="788" alt="Example EngineSFXManager setup" src="https://github.com/user-attachments/assets/b04761b4-2730-4f79-ad31-2bfa69d4addb" />
 
-The volume over speed curve:
+The volume over speed curve:<br>
 <img width="616" height="382.5" alt="Example volume over speed curve" src="https://github.com/user-attachments/assets/169f92f8-bdf1-4c68-a511-fad659e0b4ff" />
 
-The pitch over speed curve:
+The pitch over speed curve:<br>
 <img width="615" height="377" alt="Example pitch over speed curve" src="https://github.com/user-attachments/assets/a4cb9cc0-cdae-491d-b232-5e2b8b34d6c6" />
 
 If you want to use the Prototype for more examples, the source code is available for free here: https://github.com/Indigocoder1/PrototypeSub
