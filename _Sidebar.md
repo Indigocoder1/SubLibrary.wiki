@@ -43,3 +43,4 @@
 * ### [Prefab Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Prefab-Utilities)
 * ### [Miscellaneous Scripts](https://github.com/Indigocoder1/SubLibrary/wiki/Miscellaneous-Scripts)
 * ### [Status Alerter](https://github.com/Indigocoder1/SubLibrary/wiki/Status-Alerter)
+* ### [Editor Utilities](https://github.com/Indigocoder1/SubLibrary/wiki/Unity-Editor-Utilities)
