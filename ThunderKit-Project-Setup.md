@@ -41,7 +41,7 @@ And that's it! You've successfully set up ThunderKit. You can test it out to see
 
 ## Adding the BepInEx package
 This step is required if you are planning on adding references to any mods in your project.<br>
-First, go to Tools->Thunderkit->Packages
+First, go to Tools->Thunderkit->Packages<br>
 <img width="531" height="203" alt="image" src="https://github.com/user-attachments/assets/6a79676c-ded0-4227-8131-22eb97a13c17" />
 
 Then, select "Bep In Ex Pack" and click install in the top right.
